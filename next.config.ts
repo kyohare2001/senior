@@ -1,18 +1,6 @@
 import type { NextConfig } from "next";
 
-/** @type {import('next').NextConfig} */
-const nextConfig = {
-  experimental: {
-    appDir: true,
-  },
-  devIndicators: {
-    buildActivity: false,
-  },
-};
-
-module.exports = nextConfig;
+const nextConfig: NextConfig = {};
 
 export default nextConfig;
-
-
 
